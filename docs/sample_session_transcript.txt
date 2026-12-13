@@ -1,0 +1,324 @@
+# Real terminal session transcript (pexpect/pty). Passwords typed at hidden prompts are not echoed.
+# Demo master password used for the sample vault: Demo-Master-Pass-2026!
+
+  [INFO]  No vault found at: /home/claude/Syntecxhub_Password_Manager/samples/sample_vault.json
+  Create a new vault? (y/N): y
+  [INFO]  Choose a strong master password (12+ chars, 3 of: a-z, A-Z, 0-9, symbols).
+  [INFO]  There is NO recovery if you forget it.
+  New master password: 
+  [ERROR] Master password must be at least 12 characters long.
+  New master password: 
+  Confirm master password: 
+  [ERROR] Passwords do not match.
+  New master password: 
+  Confirm master password: 
+  [OK]    Vault created and encrypted.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 1
+  Service / website: GitHub
+  Username / email: alice
+  Generate a strong password? (y/N): n
+  Password: 
+  Confirm password: 
+  Notes (optional): developer account
+  [OK]    Credential saved (encrypted).
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 1
+  Service / website: Gmail
+  Username / email: alice@example.com
+  Generate a strong password? (y/N): y
+  [INFO]  A strong random password was generated (you can reveal it later).
+  Notes (optional): 
+  [OK]    Credential saved (encrypted).
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 1
+  Service / website: TempSite
+  Username / email: bob
+  Generate a strong password? (y/N): n
+  Password: 
+  Confirm password: 
+  Notes (optional): 
+  [OK]    Credential saved (encrypted).
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 1
+  Service / website: github
+  Username / email: ALICE
+  Generate a strong password? (y/N): n
+  Password: 
+  Confirm password: 
+  Notes (optional): 
+  Entry already exists. Overwrite its password? (y/N): n
+  [INFO]  Cancelled. Nothing changed.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 4
+  [INFO]  3 saved account(s).
+  #   Service   Username           Updated (UTC)
+  -----------------------------------------------------
+  1   GitHub    alice              2026-12-09T13:23:01+00:00
+  2   Gmail     alice@example.com  2026-12-09T13:23:02+00:00
+  3   TempSite  bob                2026-12-09T13:23:02+00:00
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 3
+  Search term (service, username or notes): git
+  #   Service  Username  Updated (UTC)
+  -------------------------------------------
+  1   GitHub   alice     2026-12-09T13:23:01+00:00
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 2
+  Service / website: GitHub
+
+  Service  : GitHub
+  Username : alice
+  Password : ************ (hidden)
+  Notes    : developer account
+  Created  : 2026-12-09T13:23:01+00:00
+  Updated  : 2026-12-09T13:23:01+00:00
+  Reveal password on screen? (y/N): y
+  Password : Gh-Demo-Pass-001!
+  Press Enter to hide the password...
+[2J[H  [OK]    Password hidden.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 2
+  Service / website: Nope
+  [ERROR] No entry for 'Nope'. Try 'Search' (option 3).
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 9
+  [ERROR] Invalid option. Choose 0-7.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 5
+  Service / website to delete: TempSite
+  About to delete: TempSite / bob
+  Type DELETE to confirm: no
+  [INFO]  Cancelled. Nothing was deleted.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 5
+  Service / website to delete: TempSite
+  About to delete: TempSite / bob
+  Type DELETE to confirm: DELETE
+  [OK]    Credential deleted. (Previous version kept in the .bak file.)
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 4
+  [INFO]  2 saved account(s).
+  #   Service  Username           Updated (UTC)
+  ----------------------------------------------------
+  1   GitHub   alice              2026-12-09T13:23:01+00:00
+  2   Gmail    alice@example.com  2026-12-09T13:23:02+00:00
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 6
+  Length (8-128) [20]: 16
+  Generated: B9?xV[mCCDW^qZTG
+  [INFO]  Not saved. Use option 1 to store a password.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 0
+[2J[H  [OK]    Vault locked. Goodbye.
+  Master password: 
+  [ERROR] Incorrect master password. Attempts left: 2
+  Master password: 
+  [ERROR] Incorrect master password. Attempts left: 1
+  Master password: 
+  [ERROR] Incorrect master password. Attempts left: 0
+  [ERROR] Too many failed attempts.
+  Master password: 
+  [OK]    Vault unlocked.
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 4
+  [INFO]  2 saved account(s).
+  #   Service  Username           Updated (UTC)
+  ----------------------------------------------------
+  1   GitHub   alice              2026-12-09T13:23:01+00:00
+  2   Gmail    alice@example.com  2026-12-09T13:23:02+00:00
+
+========================================================
+                SYNTECXHUB PASSWORD MANAGER             
+========================================================
+   1) Add new credential
+   2) Retrieve credential
+   3) Search credentials
+   4) List all accounts
+   5) Delete credential
+   6) Generate strong password
+   7) Change master password
+   0) Lock and exit
+========================================================
+  Select an option: 0
+[2J[H  [OK]    Vault locked. Goodbye.

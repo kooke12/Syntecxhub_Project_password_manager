@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "cipher": "AES-256-GCM",
+  "kdf": "scrypt",
+  "kdf_params": {
+    "n": 32768,
+    "r": 8,
+    "p": 1
+  },
+  "salt": "JVs2XQFFqSRxpMAwBeW/3A==",
+  "nonce": "THSy9uV9eurH/OHs",
+  "ciphertext": "KwGfhDEoHIiN+Q8qzKsS0a/gF/OKX0Ey1xGjaT1RXySt26OBArte6baxHwHOrc+6YKhRoFMorwaM6Vu0hk9iry91WpsLD1JXQJAF0nsqVxC4NrRp2YNCPttvFt3qfVDRfPkYqOE0mw+x7uS/rl6dcTY0YMN12q5d2y8anqqvlcbqS5sPIG8SnN00NHSdGLr4rMfV2kKhAFMOVM4bCeXSvfSbfVc2sNpWcU8C1CCxsRzSd5Ifa6+4R+zVBlpybAmq04chhWixCQ5DcG7V12nHOIOnHYcLbdeSESdQcWVVnVn8ao3uBDe62exh/BFwOmA871oh6lgnheJm6e3UZcc/BWWyadUqkl7b3Bn9DBnh8aJjI6TH+C3Ju7lxmYgXCD67rIys9XmNDxT7iSTpvpF6LYwGL3Lu0ogQVLjT6TGhdQcv38WqlKFND/bxGY0eB4E3LaTkTIT46RPxFHDig21NtHTNuMAvymwrjo1swE7EiXWzTgZZWyo9fO0b+o8UDHCqd5MX2P5e2JbedvIEMGGggg=="
+}

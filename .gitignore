@@ -1,0 +1,6 @@
+# Never commit real vaults or backups
+vault.json
+vault.json.bak
+*.bak
+__pycache__/
+.venv/
